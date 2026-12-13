@@ -1,0 +1,3 @@
+# Keep source checksums identical to the native PDB records.
+/source/** -text
+/debug/** -text
